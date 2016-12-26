@@ -35,7 +35,7 @@
 [GSYVideoPlayer](https://github.com/CarGuo/GSYVideoPlayer/wiki/GSYVideoPlayer)  | 继承GSYBaseVideoPlayer ，基础UI业务逻辑（播放、设置URI，暂停\播放，清除缓存，下载速度，视频时长，缓存进度等）。
 [StandardGSYVideoPlayer](https://github.com/CarGuo/GSYVideoPlayer/wiki/StandardGSYVideoPlayer)  | 继承GSYVideoPlayer 可以直接使用的标准播放器（播放逻辑，title逻辑，全屏锁定触摸逻辑，自定义UI逻辑）。
 [ListGSYVideoPlayer](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/video/ListGSYVideoPlayer) | 继承StandardGSYVideoPlayer，添加连续播放一个视频列表的功能。
-[CustomGSYVideoPlayer](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/video/CustomGSYVideoPlayer) | 继承StandardGSYVideoPlayer，小窗口进度预览，测试版本。
+[CustomGSYVideoPlayer](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/video/CustomGSYVideoPlayer.java) | 继承StandardGSYVideoPlayer，小窗口进度预览，测试版本。
 [LandLayoutVideo](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/LandLayoutVideo) | 继承CustomGSYVideoPlayer ，DEMO里演示全屏非全屏不同布局效果。
 [SampleVideo](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/SampleVideo) | 继承StandardGSYVideoPlayer，DEMO演示清晰度切换效果。
 
