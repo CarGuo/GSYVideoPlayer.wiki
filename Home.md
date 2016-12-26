@@ -39,7 +39,7 @@ CustomGSYVideoPlayer | 继承StandardGSYVideoPlayer，小窗口进度预览，�
 LandLayoutVideo | 继承CustomGSYVideoPlayer ，DEMO里演示全屏非全屏不同布局效果。
 SampleVideo | 继承StandardGSYVideoPlayer，DEMO演示清晰度切换效果。
 
-### 3、Utils
+### 3、Utils相关
 
 类 | 说明
 -------- | ---
@@ -48,6 +48,16 @@ OrientationUtils |旋转工具类。
 GSYVideoManager |视频管理器。
 Debuger |log输出类
 
+### 4、Demo相关
+类 | 说明
+-------- | ---
+PlayActivity |直接打开一个播放器作为全屏，不需要单独调用全屏功能。
+ListVideoActivity|普通列表DEMO，滑出屏幕会被是否。
+ListVideo2Activity|ListVideoUtil的DEMO，滑出列表不会被释放。
+RecyclerView2Activity|ListVideoUtil的RecyclerView。
+DetailPlayer|详情类型的DEMO，手机旋转\点击全屏等效果
+DetailListPlayer|详情类型的DEMO，播放一个列表，自动播放下一个，手机旋转\点击全屏等效果。
+WebDetailActivity|嵌套WebView的详情类型DEMO，主要是滑动演示
 
 ## 其他
 
