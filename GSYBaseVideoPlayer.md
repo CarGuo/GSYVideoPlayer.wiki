@@ -1,6 +1,7 @@
 ### GSYBaseVideoPlayer 
 
 　抽象类，底层接口、全屏与小窗口效果逻辑处理类。
+
 　
 　全屏和小窗口效果，都是切换了一个新的播放器用于展示，所以如果需要实现一些自定义效果，在继承播放器后，需要在继承的播放器中重载```startWindowFullscreen```方法，通过```super.startWindowFullscreen```获取到全屏播放器，对其做同样的设置(自定义UI，自定义回调，逻辑等)，详细可参考StandardGSYVideoPlayer的```startWindowFullscreen```。
 
