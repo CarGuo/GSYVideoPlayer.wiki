@@ -23,11 +23,6 @@
 * **连续播放一个列表的视频。**
 * **支持全屏与非全屏两套布局切换**
 
-### [*** 简书详解入口 *******************************************](http://www.jianshu.com/p/9fe377dd9750)
-### [*** 问题集锦入口 *******************************************](https://github.com/CarGuo/GSYVideoPlayer/blob/master/QUESTION.md)
-### [*** IJKPlayer问题入口 *************************************](http://www.jianshu.com/p/220b00d00deb)　
-### [*** IJKPlayer编译自定义SO入口 ******************************](http://www.jianshu.com/p/bd289e25d272)　
-
 ### 项目介绍
 #### Video相关
 * GSYBaseVideoPlayer 全屏和小窗口逻辑。
@@ -43,5 +38,11 @@
 * OrientationUtils 旋转工具类。
 * GSYVideoManager 视频管理器。
 * Debuger log输出类
+
+### [*** 简书详解入口 *******************************************](http://www.jianshu.com/p/9fe377dd9750)
+### [*** 问题集锦入口 *******************************************](https://github.com/CarGuo/GSYVideoPlayer/blob/master/QUESTION.md)
+### [*** IJKPlayer问题入口 *************************************](http://www.jianshu.com/p/220b00d00deb)　
+### [*** IJKPlayer编译自定义SO入口 ******************************](http://www.jianshu.com/p/bd289e25d272)　
+
 
 持续完善中。。。。。
