@@ -36,7 +36,7 @@ CustomGSYVideoPlayer | 继承StandardGSYVideoPlayer，小窗口进度预览，�
 LandLayoutVideo | 继承CustomGSYVideoPlayer ，DEMO里演示全屏非全屏不同布局效果。
 SampleVideo | 继承StandardGSYVideoPlayer，DEMO演示清晰度切换效果。
 
-#### Other
+#### Utils
 
 类 | 说明
 -------- | ---
@@ -44,6 +44,9 @@ ListVideoUtil |单例列表工具类，对应 DEMO ListVideo2Activity。
 OrientationUtils |旋转工具类。
 GSYVideoManager |视频管理器。
 Debuger |log输出类
+
+
+### 其他
 
 ### [*** 简书详解入口 *******************************************](http://www.jianshu.com/p/9fe377dd9750)
 ### [*** 问题集锦入口 *******************************************](https://github.com/CarGuo/GSYVideoPlayer/blob/master/QUESTION.md)
