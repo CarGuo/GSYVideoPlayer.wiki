@@ -43,6 +43,7 @@ SampleVideo | 继承StandardGSYVideoPlayer，DEMO演示清晰度切换效果。
 
 类 | 说明
 -------- | ---
+GSYVideoType | 默认配置开关（显示比例，是否硬解码，切换播放器等）
 ListVideoUtil |单例列表工具类，对应 DEMO ListVideo2Activity。
 OrientationUtils |旋转工具类。
 GSYVideoManager |视频管理器。
