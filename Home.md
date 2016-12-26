@@ -39,7 +39,7 @@ CustomGSYVideoPlayer | 继承StandardGSYVideoPlayer，小窗口进度预览，�
 LandLayoutVideo | 继承CustomGSYVideoPlayer ，DEMO里演示全屏非全屏不同布局效果。
 SampleVideo | 继承StandardGSYVideoPlayer，DEMO演示清晰度切换效果。
 
-#### 3、Utils
+### 3、Utils
 
 类 | 说明
 -------- | ---
