@@ -28,7 +28,7 @@
 
 类 | 说明
 -------- | ---
-[GSYBaseVideoPlayer](https://github.com/CarGuo/GSYVideoPlayer/wiki/GSYBaseVideoPlayer) | 全屏和小窗口逻辑。
+[GSYBaseVideoPlayer](https://github.com/CarGuo/GSYVideoPlayer/wiki/GSYBaseVideoPlayer) | 底层交互接口、全屏和小窗口逻辑。
 GSYVideoPlayer | 继承GSYBaseVideoPlayer ，基础UI业务逻辑。
 StandardGSYVideoPlayer | 继承GSYVideoPlayer 可以直接使用的标准播放器。
 ListGSYVideoPlayer | 继承StandardGSYVideoPlayer，添加连续播放一个视频列表的功能。
