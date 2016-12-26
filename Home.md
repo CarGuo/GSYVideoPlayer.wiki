@@ -23,4 +23,19 @@
 * **连续播放一个列表的视频。**
 * **支持全屏与非全屏两套布局切换**
 
+### [*** 简书详解入口 *******************************************](http://www.jianshu.com/p/9fe377dd9750)
+### [*** 问题集锦入口 *******************************************](https://github.com/CarGuo/GSYVideoPlayer/blob/master/QUESTION.md)
+### [*** IJKPlayer问题入口 *************************************](http://www.jianshu.com/p/220b00d00deb)　
+### [*** IJKPlayer编译自定义SO入口 ******************************](http://www.jianshu.com/p/bd289e25d272)　
+
+项目结构介绍 
+* GSYBaseVideoPlayer 全屏和小窗口逻辑。
+* GSYVideoPlayer 继承GSYBaseVideoPlayer ，基础UI业务逻辑。
+* StandardGSYVideoPlayer 继承GSYVideoPlayer 可以直接使用的标准播放器。
+* ListGSYVideoPlayer 继承StandardGSYVideoPlayer，添加连续播放一个视频列表的功能。
+* CustomGSYVideoPlayer 继承StandardGSYVideoPlayer，小窗口进度预览，测试版本。
+* LandLayoutVideo 继承CustomGSYVideoPlayer ，DEMO里演示全屏非全屏不同布局效果。
+* SampleVideo 继承StandardGSYVideoPlayer，DEMO演示清晰度切换效果。
+
+
 持续完善中。。。。。
