@@ -37,6 +37,7 @@
 * CustomGSYVideoPlayer 继承StandardGSYVideoPlayer，小窗口进度预览，测试版本。
 * LandLayoutVideo 继承CustomGSYVideoPlayer ，DEMO里演示全屏非全屏不同布局效果。
 * SampleVideo 继承StandardGSYVideoPlayer，DEMO演示清晰度切换效果。
+
 #### Ohter
 * ListVideoUtil 单例列表工具类，对应 DEMO ListVideo2Activity。
 * OrientationUtils 旋转工具类。
