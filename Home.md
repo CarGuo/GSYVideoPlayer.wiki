@@ -52,7 +52,7 @@ Debuger |log输出类
 类 | 说明
 -------- | ---
 PlayActivity |直接打开一个播放器作为全屏，不需要单独调用全屏功能。
-ListVideoActivity|普通列表DEMO，滑出屏幕会被是否。
+ListVideoActivity|普通列表DEMO，滑出屏幕会被释放。
 ListVideo2Activity|ListVideoUtil的DEMO，滑出列表不会被释放。
 RecyclerView2Activity|ListVideoUtil的RecyclerView。
 DetailPlayer|详情类型的DEMO，手机旋转\点击全屏等效果
