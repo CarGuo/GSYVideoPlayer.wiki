@@ -1,7 +1,7 @@
 
 ## Welcome to GSYVideoPlayer
 
-#### 该项目是基于[IJKPlayer](https://github.com/Bilibili/ijkplayer)的播放器，目前支持：
+### 该项目是基于[IJKPlayer](https://github.com/Bilibili/ijkplayer)的播放器，目前支持：
 
 * **支持基本的拖动，声音、亮度调节。**
 * **支持边播边缓存。**
@@ -28,7 +28,7 @@
 ### [*** IJKPlayer问题入口 *************************************](http://www.jianshu.com/p/220b00d00deb)　
 ### [*** IJKPlayer编译自定义SO入口 ******************************](http://www.jianshu.com/p/bd289e25d272)　
 
-项目介绍
+### 项目介绍
 #### Video相关
 * GSYBaseVideoPlayer 全屏和小窗口逻辑。
 * GSYVideoPlayer 继承GSYBaseVideoPlayer ，基础UI业务逻辑。
