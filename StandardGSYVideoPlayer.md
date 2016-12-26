@@ -1,5 +1,5 @@
 ### StandardGSYVideoPlayer
-　
+
 　标准播放器，继承于GSYVideoPlayer，可以直接使用。
 
 　因为标准播放器的暂停可播放是使用了动画按键，不喜欢的可以继承播放器后，重载方法```updateStartImage```，可参看DEMO的```LandLayoutVideo```。
