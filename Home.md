@@ -28,7 +28,8 @@
 ### [*** IJKPlayer问题入口 *************************************](http://www.jianshu.com/p/220b00d00deb)　
 ### [*** IJKPlayer编译自定义SO入口 ******************************](http://www.jianshu.com/p/bd289e25d272)　
 
-项目结构介绍 
+项目介绍
+#### Video相关
 * GSYBaseVideoPlayer 全屏和小窗口逻辑。
 * GSYVideoPlayer 继承GSYBaseVideoPlayer ，基础UI业务逻辑。
 * StandardGSYVideoPlayer 继承GSYVideoPlayer 可以直接使用的标准播放器。
@@ -36,6 +37,10 @@
 * CustomGSYVideoPlayer 继承StandardGSYVideoPlayer，小窗口进度预览，测试版本。
 * LandLayoutVideo 继承CustomGSYVideoPlayer ，DEMO里演示全屏非全屏不同布局效果。
 * SampleVideo 继承StandardGSYVideoPlayer，DEMO演示清晰度切换效果。
-
+#### Ohter
+* ListVideoUtil 单例列表工具类，对应 DEMO ListVideo2Activity。
+* OrientationUtils 旋转工具类。
+* GSYVideoManager 视频管理器。
+* Debuger log输出类
 
 持续完善中。。。。。
