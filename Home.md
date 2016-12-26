@@ -51,9 +51,11 @@ Debuger |log输出类
 
 ## 其他
 
-### [*** 问题集锦入口 *******************************************](https://github.com/CarGuo/GSYVideoPlayer/blob/master/QUESTION.md)
-### [*** IJKPlayer问题入口 *************************************](http://www.jianshu.com/p/220b00d00deb)　
-### [*** IJKPlayer编译自定义SO入口 ******************************](http://www.jianshu.com/p/bd289e25d272)
-### [*** 简书详解入口 *******************************************](http://www.jianshu.com/p/9fe377dd9750)　
+### [*** 版本更新说明 - 入口 ***](https://github.com/CarGuo/GSYVideoPlayer/blob/master/UPDATE_VERSION.md)
+### [*** 问题集锦 - 入口 ***](https://github.com/CarGuo/GSYVideoPlayer/blob/master/QUESTION.md)
+### [*** IJKPlayer问题 - 入口 ***](http://www.jianshu.com/p/220b00d00deb)　
+### [*** IJKPlayer编译自定义SO - 入口 ***](http://www.jianshu.com/p/bd289e25d272)　
+### [*** 简书详解 - 入口 ***](http://www.jianshu.com/p/9fe377dd9750)
+
 
 持续完善中。。。。。
