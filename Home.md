@@ -23,8 +23,11 @@
 * **连续播放一个列表的视频。**
 * **支持全屏与非全屏两套布局切换**
 
-### 项目介绍
-#### Video相关
+## 项目介绍
+
+### [1、简单使用说明](https://github.com/CarGuo/GSYVideoPlayer/wiki/播放器使用)
+
+### 2、Video相关
 
 类 | 说明
 -------- | ---
@@ -36,7 +39,7 @@ CustomGSYVideoPlayer | 继承StandardGSYVideoPlayer，小窗口进度预览，�
 LandLayoutVideo | 继承CustomGSYVideoPlayer ，DEMO里演示全屏非全屏不同布局效果。
 SampleVideo | 继承StandardGSYVideoPlayer，DEMO演示清晰度切换效果。
 
-#### Utils
+#### 3、Utils
 
 类 | 说明
 -------- | ---
@@ -46,7 +49,7 @@ GSYVideoManager |视频管理器。
 Debuger |log输出类
 
 
-### 其他
+## 其他
 
 ### [*** 问题集锦入口 *******************************************](https://github.com/CarGuo/GSYVideoPlayer/blob/master/QUESTION.md)
 ### [*** IJKPlayer问题入口 *************************************](http://www.jianshu.com/p/220b00d00deb)　
