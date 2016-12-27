@@ -43,10 +43,10 @@ SampleVideo | 继承StandardGSYVideoPlayer，DEMO演示清晰度切换效果。[
 
 类 | 说明
 -------- | ---
-GSYVideoType| 默认配置开关（显示比例，是否硬解码，切换播放器等）[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/utils/GSYVideoType.java)
+GSYVideoType| 默认配置开关（显示比例，是否硬解码，切换播放器等）。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/utils/GSYVideoType.java)
 ListVideoUtil |单例列表工具类，对应 DEMO ListVideo2Activity。
 OrientationUtils |旋转工具类。
-GSYVideoManager |视频管理器，实际上的单例播放器，全局暂停/播放接口，清理缓存，切换播放器等[【接口文档】](https://github.com/CarGuo/GSYVideoPlayer/wiki/GSYVideoManager)。
+GSYVideoManager |视频管理器，实际上的单例播放器，全局暂停/播放接口，清理缓存，切换播放器等。[【接口文档】](https://github.com/CarGuo/GSYVideoPlayer/wiki/GSYVideoManager)
 Debuger |log输出类
 
 ### 4、Demo相关
@@ -56,9 +56,9 @@ PlayActivity |直接打开一个播放器作为全屏，不需要单独调用全
 ListVideoActivity|普通列表DEMO，滑出屏幕会被释放。
 ListVideo2Activity|ListVideoUtil的DEMO，滑出列表不会被释放。
 RecyclerView2Activity|ListVideoUtil的RecyclerView。
-DetailPlayer|详情类型的DEMO，手机旋转\点击全屏等效果
+DetailPlayer|详情类型的DEMO，手机旋转\点击全屏等效果。
 DetailListPlayer|详情类型的DEMO，播放一个列表，自动播放下一个，手机旋转\点击全屏等效果。
-WebDetailActivity|嵌套WebView的详情类型DEMO，主要是滑动演示
+WebDetailActivity|嵌套WebView的详情类型DEMO，主要是滑动演示。
 
 ## 其他
 
