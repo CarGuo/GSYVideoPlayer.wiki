@@ -1,5 +1,4 @@
 ### VideoAllCallBack
-　
 #### 1、VideoAllCallBack
 　是最基础的视频回调接口，可继承后增加自己需要的接口，类似**StandardVideoAllCallBack**继承后用于**StandardGSYVideoPlayer**一样，去扩展你的需求
 
