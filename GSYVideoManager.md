@@ -75,3 +75,10 @@ public void setPlayPosition(int playPosition)
  */
 public void setVideoType(Context context, int videoType)
 ```
+**7、是否需要静音**
+```
+/**
+ * 是否需要静音
+ */
+public void setNeedMute(boolean needMute)
+```
