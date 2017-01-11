@@ -82,3 +82,14 @@ public void setVideoType(Context context, int videoType)
  */
 public void setNeedMute(boolean needMute)
 ```
+
+### 1.5.6
+* 修复了mUrl再error后为空的问题。
+* 增加了GSYVideoManager的option配置接口。
+
+```
+/**
+ * 设置IJK视频的option
+ */
+public void setOptionModelList(List<VideoOptionModel> optionModelList)
+```
