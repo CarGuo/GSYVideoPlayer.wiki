@@ -159,3 +159,23 @@ public static boolean backFromWindowFull(Context context)
      this.mNeedShowWifiTip = needShowWifiTip;
  }
 ```
+
+**13、设置全屏/退出全屏的按键显示**
+```
+/**
+ * 设置右下角 显示切换到全屏 的按键资源
+ * 必须在setUp之前设置
+ * 不设置使用默认
+ */
+public void setEnlargeImageRes(int mEnlargeImageRes)
+
+
+/**
+ * 设置右下角 显示退出全屏 的按键资源
+ * 必须在setUp之前设置
+ * 不设置使用默认
+ */
+public void setShrinkImageRes(int mShrinkImageRes)
+
+```
+
