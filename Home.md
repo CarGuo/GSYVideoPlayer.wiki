@@ -61,7 +61,8 @@ RecyclerView2Activity|ListVideoUtil的RecyclerView。
 DetailPlayer|详情类型的DEMO，手机旋转\点击全屏等效果。
 DetailListPlayer|详情类型的DEMO，播放一个列表，自动播放下一个，手机旋转\点击全屏等效果。
 WebDetailActivity|嵌套WebView的详情类型DEMO，主要是滑动演示。
-
+WebDetailActivity|嵌套WebView的详情类型DEMO，主要是滑动演示。
+DanmkuVideoActivity|嵌套DanmakuVideoPlayer的DEMO，主要是弹幕功能。
 ## 其他
 
 ### [*** 版本更新说明 - 入口 ***](https://github.com/CarGuo/GSYVideoPlayer/blob/master/UPDATE_VERSION.md)
