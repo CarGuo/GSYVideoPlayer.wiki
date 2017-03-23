@@ -83,7 +83,7 @@ public void setVideoType(Context context, int videoType)
 public void setNeedMute(boolean needMute)
 ```
 
-**8、的option配置接口**
+**8、option配置接口**
 
 ```
 /**
@@ -93,7 +93,8 @@ public void setOptionModelList(List<VideoOptionModel> optionModelList)
 ```
 
 
-** 9、增加超时接口**
+**9、增加超时接口**
+
 ```
 /**
  * 是否需要在buffer缓冲时，增加外部超时判断
