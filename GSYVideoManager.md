@@ -93,7 +93,7 @@ public void setOptionModelList(List<VideoOptionModel> optionModelList)
 ```
 
 
-** 9、增加超时接口
+** 9、增加超时接口**
 ```
 /**
  * 是否需要在buffer缓冲时，增加外部超时判断
