@@ -131,19 +131,6 @@ public int getDuration()
 public static void releaseAllVideos()
 ```
 
-**7、非全屏下，是否使能进度声音等触摸**
-
-此设置在全屏无效，全屏如需要也禁止触摸，可参看StandardGSYVideoPlayer的```setNeedLockFull```。
-
-```
-/**
- * 是否可以滑动界面改变进度，声音等
- */
-public void setIsTouchWiget(boolean isTouchWiget) {
-    this.mIsTouchWiget = isTouchWiget;
-}
-```
-
 **8、获取播放状态**
 ```
 
