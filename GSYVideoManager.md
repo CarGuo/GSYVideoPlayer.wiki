@@ -120,4 +120,10 @@ public void setTimeOut(int timeOut, boolean needTimeOutOther) {
 }
 
 ```
-
+```
+/**
+ * 设置自定义so包加载类
+ * 需要在instance之前设置
+ */
+public static void setIjkLibLoader(IjkLibLoader libLoader)
+```
