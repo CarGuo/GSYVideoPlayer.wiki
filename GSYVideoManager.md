@@ -120,6 +120,10 @@ public void setTimeOut(int timeOut, boolean needTimeOutOther) {
 }
 
 ```
+
+**10、动态加载so接口**
+
+
 ```
 /**
  * 设置自定义so包加载类
