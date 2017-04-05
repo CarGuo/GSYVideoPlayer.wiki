@@ -179,3 +179,23 @@ public void setShrinkImageRes(int mShrinkImageRes)
 
 ```
 
+**14、非全屏下，是否使能进度声音等触摸**
+
+此设置在全屏无效，全屏如需要也禁止触摸，可参看StandardGSYVideoPlayer的```setNeedLockFull```或者setIsTouchWigetFull。
+
+```
+/**
+ * 是否可以滑动界面改变进度，声音等
+ */
+public void setIsTouchWiget(boolean isTouchWiget) {
+    this.mIsTouchWiget = isTouchWiget;
+}
+```
+**15、全屏下，是否使能进度声音等触摸**
+```
+/**
+ * 是否可以全屏滑动界面改变进度，声音等
+ * 默认 true
+ */
+public void setIsTouchWigetFull(boolean isTouchWigetFull)
+```
