@@ -199,3 +199,16 @@ public void setIsTouchWiget(boolean isTouchWiget) {
  */
 public void setIsTouchWigetFull(boolean isTouchWigetFull)
 ```
+
+**16、增加setShowPauseCover接口**
+
+```
+/**
+ * 是否需要加载显示暂停的cover图片
+ * 打开状态下，暂停退到后台，再回到前台不会显示黑屏，但可以对某些机型有概率出现OOM
+ * 关闭情况下，暂停退到后台，再回到前台显示黑屏
+ *
+ * @param showPauseCover 默认true
+ */
+public void setShowPauseCover(boolean showPauseCover)
+```
