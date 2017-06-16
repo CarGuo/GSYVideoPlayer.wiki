@@ -90,6 +90,7 @@ public void setLockClickListener(LockClickListener lockClickListener);
 }
 
 **、9、设置触摸显示控制ui的消失时间接口 **
+
 ```
 
 /**
