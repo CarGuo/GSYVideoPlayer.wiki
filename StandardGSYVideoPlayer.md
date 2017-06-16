@@ -88,4 +88,13 @@ public void setNeedLockFull(boolean needLoadFull)
  */
 public void setLockClickListener(LockClickListener lockClickListener);
 }
+
+**、9、设置触摸显示控制ui的消失时间接口 **
+```
+
+/**
+ * 设置触摸显示控制ui的消失时间
+ * @param dismissControlTime 毫秒，默认2500
+ */
+public void setDismissControlTime(int dismissControlTime)
 ```
