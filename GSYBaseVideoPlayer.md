@@ -212,3 +212,13 @@ public void setIsTouchWigetFull(boolean isTouchWigetFull)
  */
 public void setShowPauseCover(boolean showPauseCover)
 ```
+
+**17、调整触摸滑动快进的比例**
+
+```
+/**
+ * 调整触摸滑动快进的比例
+ * @param seekRatio 滑动快进的比例，默认1。数值越大，滑动的产生的seek越小
+ */
+public void setSeekRatio(float seekRatio) 
+```
