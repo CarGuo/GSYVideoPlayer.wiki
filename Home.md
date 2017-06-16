@@ -40,7 +40,7 @@ CustomGSYVideoPlayer | 继承StandardGSYVideoPlayer，小窗口进度预览，�
 LandLayoutVideo | 继承CustomGSYVideoPlayer ，DEMO里演示全屏非全屏不同布局效果。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/LandLayoutVideo.java)
 SampleVideo | 继承StandardGSYVideoPlayer，DEMO演示清晰度切换效果。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/SampleVideo.java)
 DanmakuVideoPlayer | 继承StandardGSYVideoPlayer，DEMO演示弹幕集成效果。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/DanmakuVideoPlayer.java)
-NormalGSYVideoPlayer | 继承StandardGSYVideoPlayer，使用正常播放按键和loading的播放器。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/video/NormalGSYVideoPlayer.java)
+NormalGSYVideoPlayer | 继承StandardGSYVideoPlayer，使用图片播放按键和loading的播放器。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/video/NormalGSYVideoPlayer.java)
 ### 3、Utils相关
 
 类 | 说明
