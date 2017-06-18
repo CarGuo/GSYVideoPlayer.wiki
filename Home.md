@@ -38,7 +38,7 @@ VideoAllCallBack|视频相关的回调接口[【接口文档】](https://github.
 ListGSYVideoPlayer | 继承StandardGSYVideoPlayer，添加连续播放一个视频列表的功能。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/video/ListGSYVideoPlayer.java)
 CustomGSYVideoPlayer | 继承StandardGSYVideoPlayer，小窗口进度预览，测试版本。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/video/CustomGSYVideoPlayer.java)
 LandLayoutVideo | 继承CustomGSYVideoPlayer ，DEMO里演示全屏非全屏不同布局效果。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/LandLayoutVideo.java)
-SampleVideo | 继承StandardGSYVideoPlayer，DEMO演示清晰度切换效果。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/SampleVideo.java)
+SampleVideo | 继承StandardGSYVideoPlayer，DEMO演示清晰度切换，镜像，旋转等效果。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/SampleVideo.java)
 DanmakuVideoPlayer | 继承StandardGSYVideoPlayer，DEMO演示弹幕集成效果。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/DanmakuVideoPlayer.java)
 NormalGSYVideoPlayer | 继承StandardGSYVideoPlayer，使用图片播放按键和loading的播放器。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/video/NormalGSYVideoPlayer.java)
 ### 3、Utils相关
@@ -64,6 +64,7 @@ DetailListPlayer|详情类型的DEMO，播放一个列表，自动播放下一�
 WebDetailActivity|嵌套WebView的详情类型DEMO，主要是滑动演示。
 WebDetailActivity|嵌套WebView的详情类型DEMO，主要是滑动演示。
 DanmkuVideoActivity|嵌套DanmakuVideoPlayer的DEMO，主要是弹幕功能。
+DetailMoreTypeActivity|支持全屏与非全屏切换的清晰度，旋转，镜像等功能。
 ## 其他
 
 ### [*** 版本更新说明 - 入口 ***](https://github.com/CarGuo/GSYVideoPlayer/blob/master/UPDATE_VERSION.md)
