@@ -65,6 +65,8 @@ WebDetailActivity|嵌套WebView的详情类型DEMO，主要是滑动演示。
 WebDetailActivity|嵌套WebView的详情类型DEMO，主要是滑动演示。
 DanmkuVideoActivity|嵌套DanmakuVideoPlayer的DEMO，主要是弹幕功能。
 DetailMoreTypeActivity|支持全屏与非全屏切换的清晰度，旋转，镜像等功能。
+InputUrlDetailActivity|增加了自定义输入框输入url页面。 
+
 ## 其他
 
 ### [*** 版本更新说明 - 入口 ***](https://github.com/CarGuo/GSYVideoPlayer/blob/master/UPDATE_VERSION.md)
