@@ -22,10 +22,15 @@
 * **Https支持。**
 * **连续播放一个列表的视频。**
 * **支持全屏与非全屏两套布局切换**
+* **弹幕支持**
+* **镜像旋转**
+* **完美实现播放、暂停、前后台切换、画面调整等情况不黑屏不突变**
+* **concat、rtsp、crypto、mpeg**
+
 
 ## 项目介绍
 
-### [1、简单使用说明](https://github.com/CarGuo/GSYVideoPlayer/wiki/播放器使用)
+### [1、简单使用说明（有些老了，详见Demo）](https://github.com/CarGuo/GSYVideoPlayer/wiki/播放器使用)
 
 ### 2、Video相关
 
@@ -74,6 +79,7 @@ InputUrlDetailActivity|增加了自定义输入框输入url页面。
 ### [*** IJKPlayer问题 - 入口 ***](http://www.jianshu.com/p/220b00d00deb)　
 ### [*** IJKPlayer编译自定义SO - 入口 ***](http://www.jianshu.com/p/bd289e25d272)　
 ### [*** 简书详解 - 入口 ***](http://www.jianshu.com/p/9fe377dd9750)
+### [*** 项目支持视频格式（如果遇上黑屏，没声音） ***](https://github.com/CarGuo/GSYVideoPlayer/blob/master/DECODERS.md)
 
 
 持续完善中。。。。。
