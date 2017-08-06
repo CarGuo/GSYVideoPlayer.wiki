@@ -3,7 +3,7 @@
 
 ### 该项目是基于[IJKPlayer](https://github.com/Bilibili/ijkplayer)的播放器，目前支持：
 
-类 | 说明
+状态 | 功能
 -------- | ---
 **支持**|**边播边缓存，使用了[AndroidVideoCache](https://github.com/danikula/AndroidVideoCache)。**
 **支持**|**视频本身rotation旋转属性。**
