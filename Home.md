@@ -16,8 +16,8 @@
 **支持**|**锁定/解锁全屏点击功能；进度条小窗口预览（测试）。**
 **支持**|**全屏与非全屏两套布局切换；弹幕功能。**
 **支持**|**其他协议和编码concat、rtsp、crypto、mpeg等。**
+**支持**|**没有任何操作控件的纯播放支持。**
 待支持|**自带广告功能（目前需要自己实现）。**
-待支持|**没有任何操作控件的纯播放支持。**
 
 
 ## 项目介绍
@@ -25,6 +25,8 @@
 ### [1、简单使用说明（有些老了，详见Demo）](https://github.com/CarGuo/GSYVideoPlayer/wiki/播放器使用)
 
 ### 2、Video相关
+
+有了一些调整，后面将修改wiki说明。
 
 类 | 说明
 -------- | ---
@@ -47,6 +49,7 @@ ListVideoUtil |单例列表播放器封装，封装了StandardGSYVideoPlayer ，
 OrientationUtils |旋转工具类。[【接口文档】](https://github.com/CarGuo/GSYVideoPlayer/wiki/OrientationUtils)
 GSYVideoManager |视频管理器，实际上的单例播放器，全局暂停/播放接口，清理缓存，配种option，切换播放器，设置静音等。[【接口文档】](https://github.com/CarGuo/GSYVideoPlayer/wiki/GSYVideoManager)
 Debuger |log输出类
+GSYVideoOptionBuilder| [GSYVideoOptionBuilder](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/builder/GSYVideoOptionBuilder.java)
 
 ### 4、Demo相关
 类 | 说明
@@ -63,6 +66,8 @@ WebDetailActivity|嵌套WebView的详情类型DEMO，主要是滑动演示。
 DanmkuVideoActivity|嵌套DanmakuVideoPlayer的DEMO，主要是弹幕功能。
 DetailMoreTypeActivity|支持全屏与非全屏切换的清晰度，旋转，镜像等功能。
 InputUrlDetailActivity|增加了自定义输入框输入url页面。 
+PlayEmptyControlActivity|没有任何ui的播放页面。
+DetailControlActivity|增加一些特俗控制的播放页面。
 
 ## 其他
 
