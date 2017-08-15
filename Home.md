@@ -71,6 +71,7 @@ DetailMoreTypeActivity|支持全屏与非全屏切换的清晰度，旋转，镜
 InputUrlDetailActivity|增加了自定义输入框输入url页面。 
 PlayEmptyControlActivity|没有任何ui的播放页面。
 DetailControlActivity|增加一些特俗控制的播放页面。
+PlayEmptyControlActivity|没有任何控制ui的播放器。
 
 ## 其他
 
