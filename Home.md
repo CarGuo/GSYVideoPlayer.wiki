@@ -31,10 +31,12 @@
 
 类 | 说明
 -------- | ---
-GSYBaseVideoPlayer| 底层交互接口（全屏、小窗口、播放速度、循环、动画、旋转、横屏、滑动比例等）。[【接口文档】](https://github.com/CarGuo/GSYVideoPlayer/wiki/GSYBaseVideoPlayer)
-GSYVideoPlayer  | 继承GSYBaseVideoPlayer ，基础UI业务逻辑（播放、设置URI，暂停\播放，清除缓存，下载速度，视频时长，缓存进度等）。[【接口文档】](https://github.com/CarGuo/GSYVideoPlayer/wiki/GSYVideoPlayer)
-StandardGSYVideoPlayer | 继承GSYVideoPlayer 可以直接使用的标准播放器（播放逻辑，title逻辑，全屏锁定触摸逻辑，自定义UI逻辑）。[【接口文档】](https://github.com/CarGuo/GSYVideoPlayer/wiki/StandardGSYVideoPlayer)
-VideoAllCallBack|视频相关的回调接口[【接口文档】](https://github.com/CarGuo/GSYVideoPlayer/wiki/VideoAllCallBack)
+GSYTextureRenderView | 画面渲染绘制相关层。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer-java/src/main/java/com/shuyu/gsyvideoplayer/video/base/GSYTextureRenderView.java)
+GSYVideoView| 视频播放相关层。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer-java/src/main/java/com/shuyu/gsyvideoplayer/video/base/GSYVideoView.java)
+GSYVideoControlView| 控制与UI显示相关。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer-java/src/main/java/com/shuyu/gsyvideoplayer/video/base/GSYVideoControlView.java)
+GSYBaseVideoPlayer| 全屏和小屏幕相关处理层，最基础可基础对象类。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/wiki/GSYBaseVideoPlayer)
+StandardGSYVideoPlayer | 可以直接使用的标准播放器，标准使用例子，适合参考实现或基础[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer-java/src/main/java/com/shuyu/gsyvideoplayer/video/StandardGSYVideoPlayer.java)
+VideoAllCallBack|视频相关的回调接口[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer-java/src/main/java/com/shuyu/gsyvideoplayer/listener/VideoAllCallBack.java)
 ListGSYVideoPlayer | 继承StandardGSYVideoPlayer，添加连续播放一个视频列表的功能。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/video/ListGSYVideoPlayer.java)
 CustomGSYVideoPlayer | 继承StandardGSYVideoPlayer，小窗口进度预览，测试版本。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/video/CustomGSYVideoPlayer.java)
 LandLayoutVideo | 继承CustomGSYVideoPlayer ，DEMO里演示全屏非全屏不同布局效果。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/LandLayoutVideo.java)
