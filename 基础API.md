@@ -312,3 +312,86 @@
 
     public int getDismissControlTime()
    ```
+
+```
+    /**
+     * 利用window层播放全屏效果
+     *
+     * @param context
+     * @param actionBar 是否有actionBar，有的话需要隐藏
+     * @param statusBar 是否有状态bar，有的话需要隐藏
+     */
+    public GSYBaseVideoPlayer startWindowFullscreen(final Context context, final boolean actionBar, final boolean statusBar)
+
+```
+
+```
+    /**
+     * 显示小窗口
+     */
+    public GSYBaseVideoPlayer showSmallVideo(Point size, final boolean actionBar, final boolean statusBar) 
+```
+
+```
+    /**
+     * 隐藏小窗口
+     */
+    public void hideSmallVideo()
+```
+```
+    public boolean isShowFullAnimation()
+    
+    /**
+     * 全屏动画
+     *
+     * @param showFullAnimation 是否使用全屏动画效果
+     */
+    public void setShowFullAnimation(boolean showFullAnimation)
+```
+
+```
+    public boolean isRotateViewAuto()
+    /**
+     * 是否开启自动旋转
+     */
+    public void setRotateViewAuto(boolean rotateViewAuto)
+```
+
+```
+    public boolean isLockLand()
+    
+    /**
+     * 一全屏就锁屏横屏，默认false竖屏，可配合setRotateViewAuto使用
+     */
+    public void setLockLand(boolean lockLand)
+```
+
+```
+    public boolean isRotateWithSystem()
+    
+    
+    /**
+     * 是否更新系统旋转，false的话，系统禁止旋转也会跟着旋转
+     *
+     * @param rotateWithSystem 默认true
+     */
+    public void setRotateWithSystem(boolean rotateWithSystem)
+``` 
+
+```
+    /**
+     * 获取全屏播放器对象
+     *
+     * @return GSYVideoPlayer 如果没有则返回空。
+     */
+    public GSYVideoPlayer getFullWindowPlayer()
+```
+
+```
+    /**
+     * 退出全屏，主要用于返回键
+     *
+     * @return 返回是否全屏
+     */
+    public static boolean backFromWindowFull(Context context)
+```
