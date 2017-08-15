@@ -22,7 +22,8 @@
 
 ## 项目介绍
 
-### [1、简单使用说明（有些老了，详见Demo）](https://github.com/CarGuo/GSYVideoPlayer/wiki/播放器使用)
+### [1.1、简单使用说明（有些老了，详见Demo）](https://github.com/CarGuo/GSYVideoPlayer/wiki/播放器使用)
+### [1.2、基础API文档](https://github.com/CarGuo/GSYVideoPlayer/wiki/%E5%9F%BA%E7%A1%80API)
 
 ### 2、Video相关
 
