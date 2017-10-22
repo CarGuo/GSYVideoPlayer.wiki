@@ -1,5 +1,5 @@
 ![](https://github.com/CarGuo/GSYVideoPlayer/blob/master/home_logo.png)
-## Welcome to GSYVideoPlayer
+## Welcome to GSYVideoPlayer（请多参考Demo）
 
 ### 该项目是基于[IJKPlayer](https://github.com/Bilibili/ijkplayer)的播放器，目前支持：
 
