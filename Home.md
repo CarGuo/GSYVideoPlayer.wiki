@@ -43,7 +43,10 @@
 ## 项目介绍
 
 ### [1.1、简单使用说明（有些老了，详见Demo）](https://github.com/CarGuo/GSYVideoPlayer/wiki/播放器使用)
-### [1.2、基础API文档](https://github.com/CarGuo/GSYVideoPlayer/wiki/%E5%9F%BA%E7%A1%80API)
+### 1.2、基础API文档
+* #### [1、基础Player API](https://github.com/CarGuo/GSYVideoPlayer/wiki/%E5%9F%BA%E7%A1%80Player-API)
+* #### [2、管理器GSYVideoManager API](https://github.com/CarGuo/GSYVideoPlayer/wiki/%E7%AE%A1%E7%90%86%E5%99%A8GSYVideoManager-API)
+* #### [3、全局设置GSYVideoType API](https://github.com/CarGuo/GSYVideoPlayer/wiki/%E5%85%A8%E5%B1%80%E8%AE%BE%E7%BD%AEGSYVideoType-API)
 
 ### 2、Video相关
 
