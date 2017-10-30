@@ -42,7 +42,14 @@
 
 ## 项目介绍
 
-### [1.1、简单使用说明（有些老了，详见Demo）](https://github.com/CarGuo/GSYVideoPlayer/wiki/播放器使用)
+### 1.1、简单说明
+
+1、播放器内置常用功能接口，具体可参阅下发链接和源码，如需要自定义可通过继承播放器后，返回自定义布局或重载接口实现。
+
+2、需要注意的是，全屏与非全屏播放之间接的是通过切换显示实现的，所以如有自定义功能或参数，需要重载`startWindowFullscreen`和`resolveNormalVideoShow`接口，在其中做同步处理。避免自定义效果在切换不生效，具体可参看DEMO。
+
+3、外部需要获取播放器时，如有全屏和非全屏切换，可使用接口`detailPlayer.getCurPlay()`获取。
+
 ### 1.2、基础API文档
 * #### [1、基础Player API](https://github.com/CarGuo/GSYVideoPlayer/wiki/%E5%9F%BA%E7%A1%80Player-API)
 * #### [2、管理器GSYVideoManager API](https://github.com/CarGuo/GSYVideoPlayer/wiki/%E7%AE%A1%E7%90%86%E5%99%A8GSYVideoManager-API)
