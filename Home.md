@@ -74,7 +74,7 @@ SampleCoverVideo| 内置封面的播放器。[【源码】](https://github.com/C
 GSYVideoType| 默认配置开关（显示比例，是否硬解码，切换播放器等）。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/utils/GSYVideoType.java)
 ListVideoUtil |单例列表播放器封装，封装了StandardGSYVideoPlayer ，对应 DEMO ListVideo2Activity，目前不再维护。
 OrientationUtils |旋转工具类。[【接口文档】](https://github.com/CarGuo/GSYVideoPlayer/wiki/OrientationUtils)
-GSYVideoManager |视频管理器，实际上的单例播放器，全局暂停/播放接口，清理缓存，配种option，切换播放器，设置静音等。[【接口文档】](https://github.com/CarGuo/GSYVideoPlayer/wiki/GSYVideoManager)
+GSYVideoManager |视频管理器，实际上的单例播放器，全局暂停/播放接口，清理缓存，配种option，切换播放器，设置静音等。[【接口文档】](https://github.com/CarGuo/GSYVideoPlayer/wiki/%E7%AE%A1%E7%90%86%E5%99%A8GSYVideoManager-API)
 Debuger |log输出类
 GSYVideoOptionBuilder| 配置工具类[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer-java/src/main/java/com/shuyu/gsyvideoplayer/builder/GSYVideoOptionBuilder.java)
 GSYBaseActivityDetail | detail模式的抽象Activity [【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/utils/GSYBaseActivityDetail.java)
