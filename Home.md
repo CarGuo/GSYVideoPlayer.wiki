@@ -63,12 +63,16 @@ LandLayoutVideo | 继承CustomGSYVideoPlayer ，DEMO里演示全屏非全屏不�
 SampleVideo | 继承StandardGSYVideoPlayer，DEMO演示清晰度切换，镜像，旋转等效果。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/SampleVideo.java)
 DanmakuVideoPlayer | 继承StandardGSYVideoPlayer，DEMO演示弹幕集成效果。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/DanmakuVideoPlayer.java)
 NormalGSYVideoPlayer | 继承StandardGSYVideoPlayer，使用图片播放按键和loading的播放器。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/video/NormalGSYVideoPlayer.java)
+EmptyControlVideo | 继承StandardGSYVideoPlayer，空播放UI的播放器。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/EmptyControlVideo .java)
+SmartPickVideo | 无缝切换的播放器。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/SmartPickVideo .java)
+SampleCoverVideo| 内置封面的播放器。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/SampleCoverVideo.java)
+
 ### 3、Utils相关
 
 类 | 说明
 -------- | ---
 GSYVideoType| 默认配置开关（显示比例，是否硬解码，切换播放器等）。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/utils/GSYVideoType.java)
-ListVideoUtil |单例列表播放器封装，封装了StandardGSYVideoPlayer ，对应 DEMO ListVideo2Activity。
+ListVideoUtil |单例列表播放器封装，封装了StandardGSYVideoPlayer ，对应 DEMO ListVideo2Activity，目前不再维护。
 OrientationUtils |旋转工具类。[【接口文档】](https://github.com/CarGuo/GSYVideoPlayer/wiki/OrientationUtils)
 GSYVideoManager |视频管理器，实际上的单例播放器，全局暂停/播放接口，清理缓存，配种option，切换播放器，设置静音等。[【接口文档】](https://github.com/CarGuo/GSYVideoPlayer/wiki/GSYVideoManager)
 Debuger |log输出类
@@ -92,6 +96,8 @@ InputUrlDetailActivity|增加了自定义输入框输入url页面。
 PlayEmptyControlActivity|没有任何ui的播放页面。
 DetailControlActivity|增加一些特俗控制的播放页面。
 PlayEmptyControlActivity|没有任何控制ui的播放器。
+PlayPickActivity|无缝切换播放页面。
+DetailFilterActivity|滤镜效果播放页面
 
 ## 其他
 
