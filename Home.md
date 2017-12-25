@@ -22,6 +22,8 @@
 **支持**|**锁定/解锁全屏点击功能；进度条小窗口预览（测试）。**
 **支持**|**全屏与非全屏两套布局切换；弹幕功能。**
 **支持**|**没有任何操作控件的纯播放支持。**
+**支持**|**Demo带有RecyclerView列表滑动自动播放。**
+**支持**|**多窗体下（包括桌面）的小窗口播放。**
 待支持|**自带广告功能（目前需要自己实现）。**
 
 ## 温馨提示
@@ -76,6 +78,7 @@ NormalGSYVideoPlayer | 继承StandardGSYVideoPlayer，使用图片播放按键�
 EmptyControlVideo | 继承StandardGSYVideoPlayer，空播放UI的播放器。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/EmptyControlVideo.java)
 SmartPickVideo | 无缝切换的播放器。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/SmartPickVideo.java)
 SampleCoverVideo| 内置封面的播放器。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/SampleCoverVideo.java)
+FloatingVideo| 多窗体下的悬浮窗页面支持Video。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/FloatingVideo.java)
 
 ### 3、Utils相关
 
@@ -109,6 +112,7 @@ DetailControlActivity|增加一些特俗控制的播放页面。
 PlayEmptyControlActivity|没有任何控制ui的播放器。
 PlayPickActivity|无缝切换播放页面。
 DetailFilterActivity|滤镜效果播放页面
+WindowActivity|多窗体下（包括桌面）的小窗口播放（WindowActivity）
 
 ## 其他
 
