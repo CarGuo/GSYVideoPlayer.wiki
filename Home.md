@@ -56,6 +56,7 @@
 * #### [1、基础Player API](https://github.com/CarGuo/GSYVideoPlayer/wiki/%E5%9F%BA%E7%A1%80Player-API)
 * #### [2、管理器GSYVideoManager API](https://github.com/CarGuo/GSYVideoPlayer/wiki/%E7%AE%A1%E7%90%86%E5%99%A8GSYVideoManager-API)
 * #### [3、全局设置GSYVideoType API](https://github.com/CarGuo/GSYVideoPlayer/wiki/%E5%85%A8%E5%B1%80%E8%AE%BE%E7%BD%AEGSYVideoType-API)
+* #### 更多版本API请查阅：[版本更新说明](https://github.com/CarGuo/GSYVideoPlayer/blob/master/UPDATE_VERSION.md)
 
 ### 2、Video相关
 
