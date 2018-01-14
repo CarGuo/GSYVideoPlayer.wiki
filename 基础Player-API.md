@@ -529,3 +529,11 @@
  */
 public void setGSYVideoProgressListener(GSYVideoProgressListener videoProgressListener)
 ```
+
+```
+    /**
+     * 在点击播放的时候才进行真正setup
+     */
+    public boolean setUpLazy(String url, boolean cacheWithPlay, File cachePath, Map<String, String> mapHeadData, String title)
+
+```
