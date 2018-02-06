@@ -537,3 +537,13 @@ public void setGSYVideoProgressListener(GSYVideoProgressListener videoProgressLi
     public boolean setUpLazy(String url, boolean cacheWithPlay, File cachePath, Map<String, String> mapHeadData, String title)
 
 ```
+
+```
+/**
+  * 长时间失去音频焦点，暂停播放器
+  *
+  * @param releaseWhenLossAudio 默认true，false的时候只会暂停
+  */
+ public void setReleaseWhenLossAudio(boolean releaseWhenLossAudio)
+
+```
