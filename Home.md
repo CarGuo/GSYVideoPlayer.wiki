@@ -1,7 +1,7 @@
 ![](https://github.com/CarGuo/GSYVideoPlayer/blob/master/home_logo.png)
 ## Welcome to GSYVideoPlayer（请多参考Demo）
 
-### 该项目是基于[IJKPlayer](https://github.com/Bilibili/ijkplayer)的播放器，目前支持：
+### 该项目是基于[IJKPlayer](https://github.com/Bilibili/ijkplayer)（兼容系统MediaPlayer与EXOPlayer2）的播放器，目前支持：
 
 状态 | 功能
 -------- | ---
@@ -24,7 +24,9 @@
 **支持**|**没有任何操作控件的纯播放支持。**
 **支持**|**Demo带有RecyclerView列表滑动自动播放。**
 **支持**|**多窗体下（包括桌面）的小窗口播放。**
-待支持|**自带广告功能（目前需要自己实现）。**
+**支持**|**同时播放多个视频**
+**支持**|**片头广告、跳过广告支持。**
+**支持**|**中简插入广告功能。**
 
 ## 温馨提示
 
