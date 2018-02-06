@@ -118,6 +118,9 @@ PlayEmptyControlActivity|没有任何控制ui的播放器。
 PlayPickActivity|无缝切换播放页面。
 DetailFilterActivity|滤镜效果播放页面
 WindowActivity|多窗体下（包括桌面）的小窗口播放（WindowActivity）
+DetailADPlayer|简单片头广告
+ListMultiVideoActivity |同时播放
+DetailADPlayer2、ListADVideoActivity |高级功能广告支持
 
 ## 其他
 
