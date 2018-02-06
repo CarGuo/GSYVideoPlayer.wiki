@@ -82,8 +82,8 @@ EmptyControlVideo | 继承StandardGSYVideoPlayer，空播放UI的播放器。[�
 SmartPickVideo | 无缝切换的播放器。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/SmartPickVideo.java)
 SampleCoverVideo| 内置封面的播放器。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/SampleCoverVideo.java)
 FloatingVideo| 多窗体下的悬浮窗页面支持Video。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/FloatingVideo.java)
-GSYSampleADVideoPlayer| 简单片头广告。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/video/GSYSampleADVideoPlayer)
-GSYADVideoPlayer|广告支持[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/video/GSYADVideoPlayer)
+GSYSampleADVideoPlayer| 简单片头广告。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/video/GSYSampleADVideoPlayer.java)
+GSYADVideoPlayer|广告支持[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/video/GSYADVideoPlayer.java)
 
 ### 3、Utils相关
 
