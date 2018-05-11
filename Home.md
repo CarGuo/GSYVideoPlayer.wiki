@@ -47,7 +47,7 @@
 
 ## 项目介绍
 
-![框架图](https://github.com/CarGuo/GSYVideoPlayer/blob/master/StructureChartImg.jpg)
+![框架图](https://raw.githubusercontent.com/CarGuo/GSYVideoPlayer/master/StructureChartImg.jpg)
 
 ### 1.1、简单说明
 
