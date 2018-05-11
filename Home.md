@@ -47,6 +47,8 @@
 
 ## 项目介绍
 
+![框架图](https://github.com/CarGuo/GSYVideoPlayer/blob/master/StructureChartImg.jpg)
+
 ### 1.1、简单说明
 
 1、播放器内置常用功能接口，具体可参阅下发链接和源码，如需要自定义可通过继承播放器后，返回自定义布局或重载接口实现。
