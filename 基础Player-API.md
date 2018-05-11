@@ -547,3 +547,11 @@ public void setGSYVideoProgressListener(GSYVideoProgressListener videoProgressLi
  public void setReleaseWhenLossAudio(boolean releaseWhenLossAudio)
 
 ```
+
+```
+/**
+  * 是否根据视频尺寸，自动选择竖屏全屏或者横屏全屏，注意，这时候默认旋转无效
+  * @param autoFullWithSize 默认false
+  */
+ public void setAutoFullWithSize(boolean autoFullWithSize)
+```
