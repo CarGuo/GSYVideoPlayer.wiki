@@ -49,7 +49,7 @@
 3、外部需要获取播放器时，如有全屏和非全屏切换，可使用接口`detailPlayer.getCurPlay()`获取。
 
 ### 1.2、基础API文档
-* #### [1、基础Player API](https://github.com/CarGuo/GSYVideoPlayer/wiki/%E5%9F%BA%E7%A1%80Player-API)
+* #### [1、基础Player API](https://github.com/CarGuo/GSYVideoPlayer/wiki/%E5%9F%BA%E7%A1%80Player-API)   、  **[--- 简单使用，快速上手文档](https://github.com/CarGuo/GSYVideoPlayer/blob/master/doc/USE.md)**
 * #### [2、管理器GSYVideoManager API](https://github.com/CarGuo/GSYVideoPlayer/wiki/%E7%AE%A1%E7%90%86%E5%99%A8GSYVideoManager-API)
 * #### [3、全局设置GSYVideoType API](https://github.com/CarGuo/GSYVideoPlayer/wiki/%E5%85%A8%E5%B1%80%E8%AE%BE%E7%BD%AEGSYVideoType-API)
 * #### 更多版本API请查阅：[版本更新说明](https://github.com/CarGuo/GSYVideoPlayer/blob/master/doc/UPDATE_VERSION.md)
