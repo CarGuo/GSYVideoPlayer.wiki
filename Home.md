@@ -78,8 +78,6 @@ SampleCoverVideo| 内置封面的播放器。[【源码】](https://github.com/C
 FloatingVideo| 多窗体下的悬浮窗页面支持Video。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/FloatingVideo.java)
 GSYSampleADVideoPlayer| 简单片头广告。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/video/GSYSampleADVideoPlayer.java)
 GSYADVideoPlayer|广告支持[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/video/GSYADVideoPlayer.java)
-SwitchPlay|列表切换详情页面无缝播放[【源码】](https://github.com/CarGuo/GSYVideoPlayer/tree/master/app/src/main/java/com/example/gsyvideoplayer/switchplay)
-自定义|高级自定义demo[【源码】](https://github.com/CarGuo/GSYVideoPlayer/tree/master/app/src/main/java/com/example/gsyvideoplayer/exo)
 
 ### 3、Utils相关
 
@@ -117,6 +115,8 @@ WindowActivity|多窗体下（包括桌面）的小窗口播放（WindowActivity
 DetailADPlayer|简单片头广告
 ListMultiVideoActivity |同时播放
 DetailADPlayer2、ListADVideoActivity |高级功能广告支持
+SwitchPlay|列表切换详情页面无缝播放[【源码】](https://github.com/CarGuo/GSYVideoPlayer/tree/master/app/src/main/java/com/example/gsyvideoplayer/switchplay)
+自定义|高级自定义demo[【源码】](https://github.com/CarGuo/GSYVideoPlayer/tree/master/app/src/main/java/com/example/gsyvideoplayer/exo)
 
 ## 其他
 
