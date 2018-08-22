@@ -82,18 +82,7 @@
     public void setOptionModelList(List<VideoOptionModel> optionModelList) 
 
 ```
-```
-    public int getVideoType() 
 
-    /**
-     * 设置了视频的播放类型
-     * IJKPLAYER = 0; 默认IJK
-     * IJKEXOPLAYER2 = 2;EXOPlayer2 (最好配合GSYVideoType.SUFRACE)
-     * SYSTEMPLAYER = 4;系统播放器 (最好配合GSYVideoType.SUFRACE)
-     */
-    public void setVideoType(Context context, int videoType)
-
-```
 ```
 
     public boolean isNeedMute() 
