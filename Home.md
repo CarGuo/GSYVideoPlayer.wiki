@@ -67,7 +67,7 @@ GSYBaseVideoPlayer| 全屏和小屏幕相关处理层，最基础可基础对象
 StandardGSYVideoPlayer | 可以直接使用的标准播放器，标准使用例子，适合参考实现或基础[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer-java/src/main/java/com/shuyu/gsyvideoplayer/video/StandardGSYVideoPlayer.java)
 VideoAllCallBack|视频相关的回调接口[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer-java/src/main/java/com/shuyu/gsyvideoplayer/listener/VideoAllCallBack.java)
 ListGSYVideoPlayer | 继承StandardGSYVideoPlayer，添加连续播放一个视频列表的功能。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/tree/master/gsyVideoPlayer-java/src/main/java/com/shuyu/gsyvideoplayer/video/ListGSYVideoPlayer.java)
-CustomGSYVideoPlayer | 继承StandardGSYVideoPlayer，小窗口进度预览，测试版本。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/video/CustomGSYVideoPlayer.java)
+CustomGSYVideoPlayer | 继承StandardGSYVideoPlayer，小窗口进度预览，测试版本。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyVideoPlayer-java/video/CustomGSYVideoPlayer.java)
 LandLayoutVideo | 继承CustomGSYVideoPlayer ，DEMO里演示全屏非全屏不同布局效果。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/LandLayoutVideo.java)
 SampleVideo | 继承StandardGSYVideoPlayer，DEMO演示清晰度切换，镜像，旋转等效果。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/SampleVideo.java)
 DanmakuVideoPlayer | 继承StandardGSYVideoPlayer，DEMO演示弹幕集成效果。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/DanmakuVideoPlayer.java)
@@ -77,7 +77,7 @@ SmartPickVideo | 无缝切换的播放器。[【源码】](https://github.com/Ca
 SampleCoverVideo| 内置封面的播放器。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/SampleCoverVideo.java)
 FloatingVideo| 多窗体下的悬浮窗页面支持Video。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/app/src/main/java/com/example/gsyvideoplayer/video/FloatingVideo.java)
 GSYSampleADVideoPlayer| 简单片头广告。[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/video/GSYSampleADVideoPlayer.java)
-GSYADVideoPlayer|广告支持[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyvideoplayer/video/GSYADVideoPlayer.java)
+GSYADVideoPlayer|广告支持[【源码】](https://github.com/CarGuo/GSYVideoPlayer/blob/master/gsyVideoPlayer/src/main/java/com/shuyu/gsyVideoPlayer-java/video/GSYADVideoPlayer.java)
 
 ### 3、Utils相关
 
